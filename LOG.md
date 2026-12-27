@@ -42,13 +42,13 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: lần đầu 6/7 mục đạt (Task 5, 6, 7 dùng vòng `for` nên máy không nhận là lệnh kiểm); sau khi sửa: Kết quả: 7/7 mục đạt.
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): tự sửa tay. Bọc lệnh kiểm Task 5–7 bằng `bash -c` để có lệnh trong backtick; đọc lại: mỗi task một việc, một lần kiểm; Expected ghi đúng số việc/mã lỗi lấy từ spec; Consumes chỉ nhắc task đứng trước hoặc hàm có sẵn; không có bước commit (AGENTS.md: người giao việc đọc diff rồi commit); tách nối route (Task 5) với kiểm lọc (Task 6) và kiểm lỗi (Task 7) cho khỏi to.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
